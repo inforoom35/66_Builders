@@ -1,0 +1,129 @@
+{
+  "identity": {
+    "name": "PayBridge",
+    "tone": "Industrial Precision",
+    "description": "A Swiss-style, high-efficiency utility for converting QuickBooks data to federal payroll forms. No fluff, just function.",
+    "keywords": ["Precision", "Construction", "Compliance", "Speed"]
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Chivo, sans-serif",
+      "body": "DM Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-6xl font-black tracking-tight leading-none",
+      "h2": "text-3xl md:text-4xl font-bold tracking-tight",
+      "h3": "text-xl font-bold uppercase tracking-widest",
+      "body": "text-base md:text-lg leading-relaxed",
+      "small": "text-sm font-medium tracking-wide"
+    },
+    "installation_command": "npm install @fontsource/chivo @fontsource/dm-sans @fontsource/jetbrains-mono"
+  },
+  "colors": {
+    "theme": "light",
+    "palette": {
+      "background": "#F8FAFC",
+      "foreground": "#0F172A",
+      "primary": "#0F172A",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#E2E8F0",
+      "secondary_foreground": "#0F172A",
+      "accent": "#F97316",
+      "accent_foreground": "#FFFFFF",
+      "muted": "#F1F5F9",
+      "muted_foreground": "#64748B",
+      "border": "#CBD5E1",
+      "input": "#E2E8F0",
+      "ring": "#0F172A",
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444"
+    },
+    "usage": {
+      "body_bg": "bg-background",
+      "text_main": "text-foreground",
+      "text_muted": "text-muted-foreground",
+      "border_subtle": "border-border",
+      "accent_pop": "bg-accent text-accent-foreground"
+    }
+  },
+  "layout": {
+    "spacing_system": {
+      "container_padding": "p-6 md:p-12",
+      "section_gap": "gap-8 md:gap-16",
+      "element_gap": "gap-4"
+    },
+    "grid_strategy": {
+      "dashboard": "grid grid-cols-1 lg:grid-cols-12 gap-8",
+      "main_content": "lg:col-span-8 space-y-8",
+      "sidebar": "lg:col-span-4 space-y-8"
+    },
+    "max_width": "max-w-7xl mx-auto"
+  },
+  "components": {
+    "buttons": {
+      "base": "rounded-sm font-bold uppercase tracking-wider transition-all duration-200 active:scale-95",
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-none border border-transparent",
+      "secondary": "bg-white text-foreground border border-input hover:bg-secondary hover:text-secondary-foreground",
+      "ghost": "hover:bg-accent/10 hover:text-accent"
+    },
+    "cards": {
+      "base": "bg-white border border-border rounded-sm p-6 shadow-sm",
+      "interactive": "hover:border-primary/50 transition-colors cursor-pointer"
+    },
+    "inputs": {
+      "base": "rounded-sm border-2 border-input bg-transparent px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    },
+    "status_badges": {
+      "base": "inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2",
+      "success": "border-transparent bg-success text-white",
+      "warning": "border-transparent bg-warning text-white",
+      "error": "border-transparent bg-error text-white",
+      "pending": "border-transparent bg-secondary text-secondary-foreground"
+    }
+  },
+  "visual_enhancers": {
+    "decorations": [
+      {
+        "name": "Grid Background",
+        "css": "bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"
+      }
+    ],
+    "glassmorphism": {
+      "enabled": false,
+      "reason": "Avoid glass for this industrial utility tool. Prefer solid, opaque surfaces for clarity."
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "stroke-width-2"
+    }
+  },
+  "motion": {
+    "enabled": true,
+    "reduced_motion_aware": true,
+    "transitions": {
+      "default": "transition-all duration-200 ease-out",
+      "hover": "hover:translate-y-[-2px]"
+    }
+  },
+  "image_urls": [],
+  "instructions_to_main_agent": [
+    "Install fonts using the provided command.",
+    "Apply the 'Grid Background' class to the main app container for a technical paper look.",
+    "Use 'Chivo' for all headings to give a strong, Swiss-poster vibe.",
+    "Use 'JetBrains Mono' for all filenames, detected project codes, and data values.",
+    "The 'Upload Zone' should be massive (h-64), dashed border, with clear instructions.",
+    "Do NOT use gradients. Stick to solid colors and 1px borders.",
+    "Ensure 'Data Test IDs' are present on the upload button, download button, and project list items.",
+    "Use a 'Step-by-Step' visual flow: 1. Upload -> 2. Review -> 3. Download.",
+    "Validation warnings should be high-contrast 'Alert' components (Yellow/Black or Red/White)."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do not use generic centered layouts. Use the specified grid.",
+    "Use 2-3x more spacing than typical (e.g., p-8 or p-12).",
+    "All interactive elements must have hover states.",
+    "Respect the 'Swiss Style' - alignment is key. Left align text mostly.",
+    "Use 'sonner' for toast notifications."
+  ]
+}
